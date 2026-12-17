@@ -20,7 +20,7 @@ jobs:
           cache: maven
 
       - name: Run unit tests
-        run: mvn -B test
+        run: mvn -B -X test
 
       - name: Publish test report
         if: always()
