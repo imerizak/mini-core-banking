@@ -15,7 +15,7 @@ class TransferTests {
 
     private static final Instant NOW = Instant.now();
     private static final Currency EUR = Currency.getInstance("EUR");
-    private static final Iban IBAN = Iban.of("DE89370400440532013000");
+    private static final Iban IBAN = Iban.of("FR7699999000010000000000115");
 
     @Test
     void completesTransferWithBalancedLedgerEntries() {
